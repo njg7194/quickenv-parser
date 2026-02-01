@@ -1,0 +1,17 @@
+{
+  "name": "quickenv-parser",
+  "version": "1.0.0",
+  "description": "Fast and lightweight .env file parser with type coercion and validation",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["env", "dotenv", "parser", "config", "environment", "variables", "typescript"],
+  "author": "njg7194",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/njg7194/quickenv-parser"
+  }
+}
